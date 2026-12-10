@@ -1,4 +1,4 @@
-# Build Rust on macOS without Xcode Command Line Tools
+# Build Rust on macOS "without" Xcode Command Line Tools
 
 Build Rust on Apple Silicon without installing the Xcode Command Line Tools (CLT). No installer and no system prompt.
 
