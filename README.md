@@ -1,4 +1,4 @@
-# Rust on macOS without Xcode Command Line Tools
+# Build Rust on macOS without Xcode Command Line Tools
 
 `/Library/Developer/CommandLineTools` does not exist on the machine, so `/usr/bin/cc` resolves to a stub. The stub prints an "install developer tools" message and exits with an error, and every `rustc` link step fails with it.
 
